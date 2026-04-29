@@ -1,0 +1,29 @@
+{
+	"name": "DTU exam date finder",
+	"description": "Base Level Extension",
+	"version": "1.0",
+	"manifest_version": 3,
+	"action": {
+		"default_icon": "images/img.png"
+	},
+	"icons": {
+		"16": "images/img.png",
+		"32": "images/img.png",
+		"48": "images/img.png",
+		"128": "images/img.png"
+	},
+	"content_scripts": [
+		{
+			"js": [
+				"content.js"
+			],
+			"matches": [
+				"https://kurser.dtu.dk/course/*"
+			]
+		}
+	],
+	"permissions": [
+		"activeTab",
+		"scripting"
+	]
+}
