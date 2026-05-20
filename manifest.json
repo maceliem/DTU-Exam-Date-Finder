@@ -7,9 +7,6 @@
 		"default_icon": "images/img.png"
 	},
 	"icons": {
-		"16": "images/img.png",
-		"32": "images/img.png",
-		"48": "images/img.png",
 		"128": "images/img.png"
 	},
 	"content_scripts": [
