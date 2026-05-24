@@ -6,8 +6,6 @@ function getSlots(DateOfExaminationRow, ScheduleRow, courseName) {
 	if (findStandard != null) {
 		for (i in findStandard){
 			let slot = findStandard[i]
-			console.log(slot)
-			console.log(slot.length)
 			if (slot.length > 2){
 				findStandard[i] = slot[0] + slot[1] + "-" + slot[2]
 			}
